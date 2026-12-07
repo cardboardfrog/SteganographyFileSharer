@@ -1,4 +1,5 @@
 The code section of my dissertation.
+
 A basic web-based setup that allows users to embed files within images, which can be decoded with the correct password.
 Research and JavaScript code assisted using AI (Claude, ChatGPT, Copilot), vetted by myself.
 
